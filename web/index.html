@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A football match-preparation research interface." />
+    <title>Match Prep Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to analysis</a>
+    <aside class="rail">
+      <div class="mark" aria-label="Match Prep Studio">M<span>P</span></div>
+      <nav aria-label="Primary">
+        <button class="nav-button active" aria-label="Match overview">01</button>
+        <button class="nav-button" aria-label="Pressing analysis">02</button>
+        <button class="nav-button" aria-label="Chance quality">03</button>
+      </nav>
+      <div class="rail-meta">RESEARCH<br />ENGINEERING</div>
+    </aside>
+
+    <main id="main">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">OPPOSITION / PRE-MATCH</p>
+          <h1>Match Prep <em>Studio</em></h1>
+        </div>
+        <div class="context">
+          <label for="team-select">Evidence set</label>
+          <select id="team-select">
+            <option value="all">Arsenal open-data sample</option>
+            <option value="men">Men · 2003/04</option>
+            <option value="women">Women · 2023/24</option>
+          </select>
+        </div>
+      </header>
+
+      <section class="signal-row" aria-label="Headline signals">
+        <article>
+          <p>PRESSURES REVIEWED</p>
+          <strong id="pressure-count">—</strong>
+          <span>event-sequence sample</span>
+        </article>
+        <article>
+          <p>PRODUCTIVE REGAIN RATE</p>
+          <strong id="regain-rate">—</strong>
+          <span>within eight seconds</span>
+        </article>
+        <article>
+          <p>SHOTS MODELLED</p>
+          <strong id="shot-count">—</strong>
+          <span>grouped out-of-fold</span>
+        </article>
+        <article class="accent-card">
+          <p>REVIEW PRIORITY</p>
+          <strong id="priority-zone">—</strong>
+          <span>highest modelled zone</span>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <article class="pitch-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">MODEL VIEW / PRESSING</p>
+              <h2>Observed productive regain zones</h2>
+            </div>
+            <div class="legend"><span></span> Low <i></i> High</div>
+          </div>
+          <div class="pitch-wrap">
+            <svg id="pitch" viewBox="0 0 120 80" role="img" aria-label="Pitch heatmap of productive pressure">
+              <g id="heatmap"></g>
+              <g class="pitch-lines">
+                <rect x="1" y="1" width="118" height="78"></rect>
+                <path d="M60 1V79M102 18H119V62H102ZM114 30H119V50H114Z"></path>
+                <circle cx="60" cy="40" r="10"></circle>
+                <circle cx="60" cy="40" r=".6" class="spot"></circle>
+              </g>
+            </svg>
+          </div>
+          <div class="callout">
+            <span>COACHING QUESTION</span>
+            <p id="coaching-question">Loading the evidence-led prompt…</p>
+          </div>
+        </article>
+
+        <aside class="review-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EVIDENCE QUEUE</p>
+              <h2>Review next</h2>
+            </div>
+            <button id="threshold-toggle" class="ghost-button">High confidence</button>
+          </div>
+          <ol id="review-list" class="review-list" aria-live="polite"></ol>
+        </aside>
+      </section>
+
+      <section class="method-strip">
+        <div>
+          <p class="eyebrow">DECISION CONTRACT</p>
+          <h2>Evidence first. Model second. Video always.</h2>
+        </div>
+        <p>
+          The interface ranks descriptive patterns for analyst review; a predictive pressure model
+          failed its research gate and is withheld. Every signal stays traceable to provider events.
+        </p>
+        <a href="/method.html">Read methodology <span>↗</span></a>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

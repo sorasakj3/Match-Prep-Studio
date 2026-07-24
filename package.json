@@ -1,0 +1,16 @@
+{
+  "name": "match-prep-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An analyst-facing football research application with a dependency-free TypeScript server.",
+  "scripts": {
+    "dev": "node --experimental-strip-types server.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts",
+    "build:data": "python3 analytics/build_db.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+

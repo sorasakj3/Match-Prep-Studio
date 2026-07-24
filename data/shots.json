@@ -1,0 +1,2434 @@
+[
+  {
+    "team": "Arsenal",
+    "player": "Patrick Vieira",
+    "x": 111.3,
+    "y": 39.7,
+    "xg": 0.3846229643240131,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 103.9,
+    "y": 25.9,
+    "xg": 0.06386667288610409,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jamie Redknapp",
+    "x": 94.1,
+    "y": 29.5,
+    "xg": 0.027487568861342012,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Mauricio Taricco",
+    "x": 93.7,
+    "y": 23.1,
+    "xg": 0.020957287368828997,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Fr\u00e9d\u00e9ric Oumar Kanout\u00e9",
+    "x": 99.1,
+    "y": 45.7,
+    "xg": 0.03485179144912877,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 109.7,
+    "y": 32.9,
+    "xg": 0.225888501122926,
+    "goal": 1
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Fr\u00e9d\u00e9ric Oumar Kanout\u00e9",
+    "x": 93.3,
+    "y": 33.1,
+    "xg": 0.078288990249091,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Simon Davies",
+    "x": 96.5,
+    "y": 37.8,
+    "xg": 0.05147409041243895,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 98.4,
+    "y": 44.7,
+    "xg": 0.19144682858768367,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Johnnie Jackson",
+    "x": 91.0,
+    "y": 46.7,
+    "xg": 0.036146372304614406,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Fr\u00e9d\u00e9ric Oumar Kanout\u00e9",
+    "x": 91.7,
+    "y": 42.8,
+    "xg": 0.026776339908387188,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 95.7,
+    "y": 23.6,
+    "xg": 0.026092476931862455,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jamie Redknapp",
+    "x": 93.0,
+    "y": 38.2,
+    "xg": 0.03162320029671564,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 108.1,
+    "y": 46.8,
+    "xg": 0.18603543760928234,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jamie Redknapp",
+    "x": 93.6,
+    "y": 26.7,
+    "xg": 0.026118601909654586,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Fr\u00e9d\u00e9ric Oumar Kanout\u00e9",
+    "x": 116.6,
+    "y": 24.9,
+    "xg": 0.08671902420641564,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 107.4,
+    "y": 49.7,
+    "xg": 0.1138859616276106,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 93.9,
+    "y": 27.7,
+    "xg": 0.0285233381150592,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jermain Defoe",
+    "x": 111.0,
+    "y": 30.5,
+    "xg": 0.10133812728075364,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 109.8,
+    "y": 31.2,
+    "xg": 0.15500017165257196,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jermain Defoe",
+    "x": 112.1,
+    "y": 30.8,
+    "xg": 0.01695415773918859,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Jermain Defoe",
+    "x": 99.2,
+    "y": 25.7,
+    "xg": 0.04197175974529394,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur",
+    "player": "Robbie Keane",
+    "x": 108.0,
+    "y": 40.1,
+    "xg": 0.25936824702799466,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 108.5,
+    "y": 33.5,
+    "xg": 0.40552566732834544,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 93.2,
+    "y": 47.4,
+    "xg": 0.03043991156832454,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea",
+    "player": "Hern\u00e1n Jorge Crespo",
+    "x": 91.5,
+    "y": 30.6,
+    "xg": 0.04907236060520294,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea",
+    "player": "Hern\u00e1n Jorge Crespo",
+    "x": 109.6,
+    "y": 40.6,
+    "xg": 0.029086247300981936,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Glen Johnson",
+    "x": 101.4,
+    "y": 54.8,
+    "xg": 0.04671012331569347,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Frank Lampard",
+    "x": 89.1,
+    "y": 33.7,
+    "xg": 0.01639971349201137,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Glen Johnson",
+    "x": 91.9,
+    "y": 59.2,
+    "xg": 0.012449605533031228,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Laureano Bisan-Etame Mayer",
+    "x": 99.7,
+    "y": 47.5,
+    "xg": 0.16175860410282042,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 103.3,
+    "y": 40.1,
+    "xg": 0.09133530861896343,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "G\u00e9r\u00e9mi Sorele N\"Djitap Fotso",
+    "x": 83.4,
+    "y": 32.8,
+    "xg": 0.014603032913193092,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Hern\u00e1n Jorge Crespo",
+    "x": 105.3,
+    "y": 59.9,
+    "xg": 0.045131095163241854,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 96.4,
+    "y": 28.1,
+    "xg": 0.013463448225885107,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 107.8,
+    "y": 38.7,
+    "xg": 0.01867486025395753,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 97.9,
+    "y": 30.4,
+    "xg": 0.04722370877610739,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Gilberto Aparecido da Silva",
+    "x": 96.9,
+    "y": 39.8,
+    "xg": 0.030307212311476744,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 103.8,
+    "y": 23.9,
+    "xg": 0.019492493063822922,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 98.5,
+    "y": 41.9,
+    "xg": 0.03776236239716264,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Nwankwo Christian Kanu",
+    "x": 112.5,
+    "y": 45.3,
+    "xg": 0.032579063903652394,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 111.1,
+    "y": 43.2,
+    "xg": 0.6476235838708893,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 110.6,
+    "y": 40.6,
+    "xg": 0.5858956748343219,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 110.9,
+    "y": 33.6,
+    "xg": 0.01470986905966339,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 99.6,
+    "y": 33.5,
+    "xg": 0.08336647425704526,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Joe Cole",
+    "x": 102.4,
+    "y": 45.1,
+    "xg": 0.06036912660821915,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Paul Scholes",
+    "x": 104.8,
+    "y": 34.7,
+    "xg": 0.1624857425228069,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 103.1,
+    "y": 12.0,
+    "xg": 0.015461751530780582,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Roy Keane",
+    "x": 95.3,
+    "y": 20.5,
+    "xg": 0.04663215448642808,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Roy Keane",
+    "x": 95.2,
+    "y": 26.8,
+    "xg": 0.03966126005550392,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 103.1,
+    "y": 42.7,
+    "xg": 0.08435940804048321,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 114.1,
+    "y": 52.5,
+    "xg": 0.2595122851308264,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Eric Daniel Djemba-Djemba",
+    "x": 95.9,
+    "y": 40.2,
+    "xg": 0.016538547432794336,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Jos\u00e9 Antonio Reyes Calder\u00f3n",
+    "x": 107.4,
+    "y": 29.9,
+    "xg": 0.3225423760743044,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Sulzeer Jeremiah ''Sol' Campbell",
+    "x": 112.1,
+    "y": 39.7,
+    "xg": 0.060634279524803374,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 100.2,
+    "y": 27.2,
+    "xg": 0.10036651330148841,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 98.0,
+    "y": 26.9,
+    "xg": 0.04093715903815303,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 102.6,
+    "y": 35.8,
+    "xg": 0.03322166659099639,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 87.3,
+    "y": 55.0,
+    "xg": 0.017255425509672143,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 96.1,
+    "y": 21.9,
+    "xg": 0.023816076992187702,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 95.5,
+    "y": 35.2,
+    "xg": 0.018469852962764065,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Paul Scholes",
+    "x": 94.1,
+    "y": 46.1,
+    "xg": 0.08760149750031872,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Paul Scholes",
+    "x": 96.3,
+    "y": 21.3,
+    "xg": 0.01979745988401102,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Roy Keane",
+    "x": 107.6,
+    "y": 49.0,
+    "xg": 0.16428386491599753,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 88.4,
+    "y": 47.4,
+    "xg": 0.04516397451955301,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 112.6,
+    "y": 39.7,
+    "xg": 0.06968892162111767,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Roy Keane",
+    "x": 111.4,
+    "y": 49.5,
+    "xg": 0.06110433776263022,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Louis Saha",
+    "x": 94.7,
+    "y": 55.5,
+    "xg": 0.034603087549532265,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 89.9,
+    "y": 29.2,
+    "xg": 0.020139422754357587,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 100.5,
+    "y": 45.1,
+    "xg": 0.16254955509168306,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Wes Brown",
+    "x": 115.5,
+    "y": 44.4,
+    "xg": 0.1174574086428545,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Louis Saha",
+    "x": 114.8,
+    "y": 33.5,
+    "xg": 0.38590360642420585,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 104.9,
+    "y": 29.1,
+    "xg": 0.17763200773232787,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Gilberto Aparecido da Silva",
+    "x": 115.6,
+    "y": 47.0,
+    "xg": 0.05016805837985291,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 101.3,
+    "y": 19.3,
+    "xg": 0.06578907024478506,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Ruud van Nistelrooy",
+    "x": 111.2,
+    "y": 42.0,
+    "xg": 0.15047752711466295,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Laureano Bisan-Etame Mayer",
+    "x": 110.7,
+    "y": 52.0,
+    "xg": 0.22735998983228406,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 111.7,
+    "y": 45.9,
+    "xg": 0.10290476485518273,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Adrian Mutu",
+    "x": 112.3,
+    "y": 35.3,
+    "xg": 0.08370470635533567,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Ei\u00f0ur Sm\u00e1ri Gu\u00f0johnsen",
+    "x": 115.6,
+    "y": 49.3,
+    "xg": 0.33209775788691454,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea",
+    "player": "William Gallas",
+    "x": 115.8,
+    "y": 52.2,
+    "xg": 0.033135938757496014,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 105.3,
+    "y": 30.3,
+    "xg": 0.06018553173157907,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Sulzeer Jeremiah ''Sol' Campbell",
+    "x": 98.0,
+    "y": 40.7,
+    "xg": 0.042556837065479476,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "William Gallas",
+    "x": 111.9,
+    "y": 41.2,
+    "xg": 0.051422785585514164,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 110.6,
+    "y": 19.7,
+    "xg": 0.042514974232581854,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Patrick Vieira",
+    "x": 107.0,
+    "y": 33.8,
+    "xg": 0.17265769426164002,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea",
+    "player": "Ei\u00f0ur Sm\u00e1ri Gu\u00f0johnsen",
+    "x": 118.5,
+    "y": 48.8,
+    "xg": 0.03203519298780243,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Mario Melchiot",
+    "x": 117.0,
+    "y": 42.6,
+    "xg": 0.5003856539500827,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 91.9,
+    "y": 40.5,
+    "xg": 0.02494864969644136,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 114.0,
+    "y": 47.6,
+    "xg": 0.24594991264802213,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 99.1,
+    "y": 74.6,
+    "xg": 0.011197697665235429,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "John Terry",
+    "x": 113.5,
+    "y": 30.1,
+    "xg": 0.15235014902769867,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Claude Mak\u00e9l\u00e9l\u00e9",
+    "x": 101.2,
+    "y": 38.7,
+    "xg": 0.03314779920384344,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 97.0,
+    "y": 57.4,
+    "xg": 0.03508360452511761,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Kolo Habib Tour\u00e9",
+    "x": 110.7,
+    "y": 40.4,
+    "xg": 0.03709591493592101,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Wayne Bridge",
+    "x": 106.3,
+    "y": 33.7,
+    "xg": 0.05068667062740579,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Scott Parker",
+    "x": 94.4,
+    "y": 42.3,
+    "xg": 0.1396552115545628,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "G\u00e9r\u00e9mi Sorele N\"Djitap Fotso",
+    "x": 113.1,
+    "y": 43.1,
+    "xg": 0.05732563780225469,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Claude Mak\u00e9l\u00e9l\u00e9",
+    "x": 89.3,
+    "y": 32.9,
+    "xg": 0.03205620466668403,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "Frank Lampard",
+    "x": 98.0,
+    "y": 40.6,
+    "xg": 0.07691202879981826,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "William Gallas",
+    "x": 110.6,
+    "y": 40.9,
+    "xg": 0.18992349291996993,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea",
+    "player": "G\u00e9r\u00e9mi Sorele N\"Djitap Fotso",
+    "x": 86.6,
+    "y": 31.9,
+    "xg": 0.025422151799229915,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Gilberto Aparecido da Silva",
+    "x": 100.8,
+    "y": 53.7,
+    "xg": 0.05592791590958953,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Gilberto Aparecido da Silva",
+    "x": 112.0,
+    "y": 51.5,
+    "xg": 0.11474769261026618,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Patrick Vieira",
+    "x": 111.5,
+    "y": 42.7,
+    "xg": 0.03884544859432521,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "John Arne Semundseth Riise",
+    "x": 81.9,
+    "y": 29.0,
+    "xg": 0.0033553208667384264,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Sami Hyypi\u00e4",
+    "x": 117.9,
+    "y": 40.8,
+    "xg": 0.44640398710277385,
+    "goal": 1
+  },
+  {
+    "team": "Liverpool",
+    "player": "Harry Kewell",
+    "x": 97.6,
+    "y": 33.5,
+    "xg": 0.025890567514555707,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Sami Hyypi\u00e4",
+    "x": 112.2,
+    "y": 39.6,
+    "xg": 0.055605839449732464,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 110.4,
+    "y": 52.4,
+    "xg": 0.14839154558150885,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 103.1,
+    "y": 28.1,
+    "xg": 0.02627505388683638,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Michael Owen",
+    "x": 107.6,
+    "y": 35.9,
+    "xg": 0.06328562332928361,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 104.3,
+    "y": 30.3,
+    "xg": 0.21542773976435164,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 91.3,
+    "y": 26.1,
+    "xg": 0.027888366258673893,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Michael Owen",
+    "x": 112.2,
+    "y": 48.2,
+    "xg": 0.21780539946330144,
+    "goal": 1
+  },
+  {
+    "team": "Liverpool",
+    "player": "Harry Kewell",
+    "x": 114.8,
+    "y": 26.5,
+    "xg": 0.08092040771542938,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Laureano Bisan-Etame Mayer",
+    "x": 110.1,
+    "y": 45.7,
+    "xg": 0.09193789914863292,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 118.3,
+    "y": 47.4,
+    "xg": 0.22162526530517832,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Harry Kewell",
+    "x": 93.1,
+    "y": 43.8,
+    "xg": 0.0833081315052941,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Robert Pir\u00e8s",
+    "x": 112.7,
+    "y": 31.6,
+    "xg": 0.09702816098431524,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 112.1,
+    "y": 30.0,
+    "xg": 0.30066901969399606,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 89.5,
+    "y": 28.7,
+    "xg": 0.02671108201670941,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Harry Kewell",
+    "x": 96.8,
+    "y": 26.4,
+    "xg": 0.0159563190462961,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 111.4,
+    "y": 39.2,
+    "xg": 0.12888235178700352,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Steven Gerrard",
+    "x": 96.1,
+    "y": 53.2,
+    "xg": 0.0432711347702722,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 111.6,
+    "y": 41.2,
+    "xg": 0.6272837901307587,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 112.9,
+    "y": 42.7,
+    "xg": 0.8176812306013745,
+    "goal": 1
+  },
+  {
+    "team": "Liverpool",
+    "player": "Michael Owen",
+    "x": 106.9,
+    "y": 31.4,
+    "xg": 0.057209358532853916,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Steven Gerrard",
+    "x": 91.1,
+    "y": 36.1,
+    "xg": 0.03551029292360638,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 91.5,
+    "y": 34.5,
+    "xg": 0.038612950945927614,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 117.9,
+    "y": 24.7,
+    "xg": 0.07747229800355424,
+    "goal": 0
+  },
+  {
+    "team": "Liverpool",
+    "player": "Steven Gerrard",
+    "x": 92.1,
+    "y": 30.4,
+    "xg": 0.011036523437525782,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 107.7,
+    "y": 28.8,
+    "xg": 0.07693050810524565,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Fredrik Ljungberg",
+    "x": 106.4,
+    "y": 45.1,
+    "xg": 0.020507504627888765,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Ruud van Nistelrooy",
+    "x": 118.4,
+    "y": 33.5,
+    "xg": 0.032409170811304885,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Ruud van Nistelrooy",
+    "x": 98.3,
+    "y": 39.4,
+    "xg": 0.01797155875684544,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Ashley Cole",
+    "x": 96.3,
+    "y": 30.6,
+    "xg": 0.1132029590224914,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Quinton Fortune Kolobea",
+    "x": 104.2,
+    "y": 41.2,
+    "xg": 0.022083494031966702,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Dennis Bergkamp",
+    "x": 98.1,
+    "y": 32.5,
+    "xg": 0.04553362540206195,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Cristiano Ronaldo dos Santos Aveiro",
+    "x": 96.6,
+    "y": 57.8,
+    "xg": 0.03769711376056802,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Cristiano Ronaldo dos Santos Aveiro",
+    "x": 96.4,
+    "y": 49.9,
+    "xg": 0.05916641284811536,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Gilberto Aparecido da Silva",
+    "x": 89.6,
+    "y": 40.2,
+    "xg": 0.021475205262629762,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 98.8,
+    "y": 65.3,
+    "xg": 0.0071554947711216016,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Cristiano Ronaldo dos Santos Aveiro",
+    "x": 107.1,
+    "y": 59.9,
+    "xg": 0.0955224895668189,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Ruud van Nistelrooy",
+    "x": 112.5,
+    "y": 53.5,
+    "xg": 0.12386014360246446,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Thierry Henry",
+    "x": 104.2,
+    "y": 30.0,
+    "xg": 0.006650072450009429,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal",
+    "player": "Eduardo C\u00e9sar Daude Gaspar",
+    "x": 80.9,
+    "y": 47.6,
+    "xg": 0.015232434613594267,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United",
+    "player": "Ruud van Nistelrooy",
+    "x": 108.2,
+    "y": 40.1,
+    "xg": 0.28295272104245534,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 110.8,
+    "y": 43.4,
+    "xg": 0.04898736207418122,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Victoria Pelova",
+    "x": 108.8,
+    "y": 54.5,
+    "xg": 0.05900677269916381,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 112.4,
+    "y": 31.0,
+    "xg": 0.20702085667774858,
+    "goal": 1
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Geyse da Silva Ferreira",
+    "x": 96.5,
+    "y": 58.7,
+    "xg": 0.011095150554502232,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Geyse da Silva Ferreira",
+    "x": 108.2,
+    "y": 42.1,
+    "xg": 0.020861942080502623,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Leah Galton",
+    "x": 107.0,
+    "y": 27.2,
+    "xg": 0.17049434623602627,
+    "goal": 1
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Luc\u00eda Garc\u00eda C\u00f3rdoba",
+    "x": 101.0,
+    "y": 54.1,
+    "xg": 0.12551348227067238,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 104.1,
+    "y": 39.5,
+    "xg": 0.06633518123339881,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Millie Turner",
+    "x": 111.9,
+    "y": 37.7,
+    "xg": 0.045163873978442036,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Geyse da Silva Ferreira",
+    "x": 112.1,
+    "y": 53.3,
+    "xg": 0.0691633112501771,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 98.8,
+    "y": 49.9,
+    "xg": 0.07351571846030915,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 112.4,
+    "y": 40.8,
+    "xg": 0.09009232722692523,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 108.9,
+    "y": 26.9,
+    "xg": 0.14362840824691386,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 98.0,
+    "y": 27.9,
+    "xg": 0.06047661667821647,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 106.8,
+    "y": 35.4,
+    "xg": 0.13626644511707067,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Melvine Malard",
+    "x": 109.5,
+    "y": 41.7,
+    "xg": 0.16877219738857138,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Kim Little",
+    "x": 102.0,
+    "y": 37.0,
+    "xg": 0.03725255985194767,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Amanda Ilestedt",
+    "x": 115.2,
+    "y": 53.9,
+    "xg": 0.03525041401505566,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 93.2,
+    "y": 50.2,
+    "xg": 0.07501511322044051,
+    "goal": 0
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Melvine Malard",
+    "x": 108.6,
+    "y": 46.2,
+    "xg": 0.2254428265720286,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Caitlin Jade Foord",
+    "x": 104.2,
+    "y": 25.8,
+    "xg": 0.07408400482511655,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 90.9,
+    "y": 34.2,
+    "xg": 0.07786461029207431,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 93.1,
+    "y": 46.4,
+    "xg": 0.06090285583752393,
+    "goal": 1
+  },
+  {
+    "team": "Manchester United W",
+    "player": "Hinata Miyazawa",
+    "x": 96.4,
+    "y": 51.0,
+    "xg": 0.016597147193840027,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Caitlin Jade Foord",
+    "x": 104.9,
+    "y": 31.6,
+    "xg": 0.077362530601796,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 109.1,
+    "y": 25.3,
+    "xg": 0.1841345252587834,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 102.9,
+    "y": 53.8,
+    "xg": 0.08775325990889252,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 113.9,
+    "y": 58.3,
+    "xg": 0.1127024343287961,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 105.7,
+    "y": 40.2,
+    "xg": 0.25399595576166706,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 105.0,
+    "y": 50.8,
+    "xg": 0.09487932093161758,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 108.7,
+    "y": 28.8,
+    "xg": 0.061748548013132815,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Amanda Ilestedt",
+    "x": 108.2,
+    "y": 46.3,
+    "xg": 0.07570914217694202,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Kim Little",
+    "x": 108.1,
+    "y": 40.1,
+    "xg": 0.26771782875451255,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 101.1,
+    "y": 58.1,
+    "xg": 0.02289398211813947,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Caitlin Jade Foord",
+    "x": 92.5,
+    "y": 35.1,
+    "xg": 0.0609914052640189,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 100.0,
+    "y": 55.0,
+    "xg": 0.026577302472054403,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Jill Roord",
+    "x": 96.2,
+    "y": 43.6,
+    "xg": 0.062277643389910216,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 96.9,
+    "y": 57.0,
+    "xg": 0.036808547656203845,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Leila Ouahabi El Ouahabi",
+    "x": 98.4,
+    "y": 31.0,
+    "xg": 0.05117576218969286,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 104.5,
+    "y": 26.9,
+    "xg": 0.18181144561068752,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 116.3,
+    "y": 54.5,
+    "xg": 0.03391644397911009,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 100.7,
+    "y": 42.9,
+    "xg": 0.05375264988254408,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 112.4,
+    "y": 44.7,
+    "xg": 0.11287888124552015,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 97.7,
+    "y": 17.6,
+    "xg": 0.026322884194101687,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 107.5,
+    "y": 40.9,
+    "xg": 0.3211946071806712,
+    "goal": 1
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Julie Blakstad",
+    "x": 106.0,
+    "y": 33.6,
+    "xg": 0.2076372509163172,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 111.8,
+    "y": 35.9,
+    "xg": 0.46847181597454535,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 92.0,
+    "y": 57.4,
+    "xg": 0.06270173738097502,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 105.1,
+    "y": 48.6,
+    "xg": 0.11301594236120717,
+    "goal": 1
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Mary Boio Fowler",
+    "x": 100.6,
+    "y": 26.3,
+    "xg": 0.13827936299655724,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Khadija Monifa Shaw",
+    "x": 114.0,
+    "y": 37.1,
+    "xg": 0.08101071874897797,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 94.8,
+    "y": 29.9,
+    "xg": 0.1140372840656494,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 110.2,
+    "y": 42.3,
+    "xg": 0.6183542449887863,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Jessie Alexandra Fleming",
+    "x": 94.5,
+    "y": 41.0,
+    "xg": 0.021379679551702762,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Johanna Rytting-Kaneryd",
+    "x": 105.7,
+    "y": 52.5,
+    "xg": 0.2216823450313261,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Carlotte Wubben-Moy",
+    "x": 85.1,
+    "y": 37.5,
+    "xg": 0.02932192520369788,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Amanda Ilestedt",
+    "x": 113.0,
+    "y": 43.5,
+    "xg": 0.025562267285527067,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 110.7,
+    "y": 29.0,
+    "xg": 0.19631829052164423,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Erin Cuthbert",
+    "x": 97.7,
+    "y": 36.8,
+    "xg": 0.11534239100082973,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Victoria Pelova",
+    "x": 99.7,
+    "y": 48.4,
+    "xg": 0.1331428503111457,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 98.6,
+    "y": 43.4,
+    "xg": 0.1442188929332046,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 100.4,
+    "y": 45.5,
+    "xg": 0.0676257241547518,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 100.8,
+    "y": 43.9,
+    "xg": 0.2373244793340989,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 108.1,
+    "y": 40.1,
+    "xg": 0.279209473729843,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Francesca Kirby",
+    "x": 92.2,
+    "y": 33.3,
+    "xg": 0.07466451484529867,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Erin Cuthbert",
+    "x": 102.5,
+    "y": 15.1,
+    "xg": 0.030688571149590296,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 107.7,
+    "y": 37.2,
+    "xg": 0.4584447712756207,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 102.6,
+    "y": 38.9,
+    "xg": 0.13688574476704693,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Samantha May Kerr",
+    "x": 109.5,
+    "y": 40.4,
+    "xg": 0.02226130312207713,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Samantha May Kerr",
+    "x": 115.2,
+    "y": 44.2,
+    "xg": 0.05977664977934758,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Jessie Alexandra Fleming",
+    "x": 101.0,
+    "y": 24.9,
+    "xg": 0.03190349493557697,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Mia Renee Fishel",
+    "x": 98.3,
+    "y": 34.8,
+    "xg": 0.047649773701397925,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 113.5,
+    "y": 42.7,
+    "xg": 0.10210797169604681,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Mia Renee Fishel",
+    "x": 108.7,
+    "y": 43.1,
+    "xg": 0.010041159348997422,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 99.4,
+    "y": 46.7,
+    "xg": 0.13995107383246103,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Samantha May Kerr",
+    "x": 114.6,
+    "y": 35.4,
+    "xg": 0.027264102939382768,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 104.4,
+    "y": 56.6,
+    "xg": 0.060144995307521036,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Caitlin Jade Foord",
+    "x": 101.9,
+    "y": 51.0,
+    "xg": 0.04762655072641293,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 109.3,
+    "y": 43.2,
+    "xg": 0.1310239693605993,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 116.6,
+    "y": 36.7,
+    "xg": 0.8106727954163893,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 107.2,
+    "y": 38.9,
+    "xg": 0.24273961867842628,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 92.4,
+    "y": 46.2,
+    "xg": 0.07624203542144167,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Martha Thomas",
+    "x": 113.1,
+    "y": 53.0,
+    "xg": 0.23873387977602553,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 111.5,
+    "y": 50.4,
+    "xg": 0.32575114983094716,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Jessica Naz",
+    "x": 111.0,
+    "y": 24.5,
+    "xg": 0.07567911688942408,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Kit Graham",
+    "x": 112.4,
+    "y": 43.2,
+    "xg": 0.3349995259052427,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 113.5,
+    "y": 47.8,
+    "xg": 0.008189760324041161,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 103.1,
+    "y": 55.7,
+    "xg": 0.1453924888196246,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Grace Clinton",
+    "x": 97.0,
+    "y": 57.0,
+    "xg": 0.06611735214528768,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 95.6,
+    "y": 41.7,
+    "xg": 0.16020610311865094,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 115.2,
+    "y": 40.0,
+    "xg": 0.9232690731663986,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 103.9,
+    "y": 30.5,
+    "xg": 0.24990645284469198,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 116.4,
+    "y": 44.8,
+    "xg": 0.6784783284128564,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Ramona Petzelberger",
+    "x": 104.4,
+    "y": 51.1,
+    "xg": 0.23108653542534818,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 94.0,
+    "y": 30.9,
+    "xg": 0.05032838051461692,
+    "goal": 0
+  },
+  {
+    "team": "Tottenham Hotspur Women",
+    "player": "Bethany England",
+    "x": 112.0,
+    "y": 37.7,
+    "xg": 0.03826810059100194,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 94.5,
+    "y": 36.6,
+    "xg": 0.08755902170860161,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 95.5,
+    "y": 48.0,
+    "xg": 0.15131000338961362,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Kim Little",
+    "x": 106.1,
+    "y": 53.0,
+    "xg": 0.12521775213430655,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 114.6,
+    "y": 53.0,
+    "xg": 0.1526610904912113,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 111.8,
+    "y": 51.9,
+    "xg": 0.06611306123154133,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Sjoeke N\u00fcsken",
+    "x": 110.3,
+    "y": 38.5,
+    "xg": 0.46269368492852514,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Erin Cuthbert",
+    "x": 95.8,
+    "y": 49.0,
+    "xg": 0.12900544557752544,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 95.4,
+    "y": 30.5,
+    "xg": 0.05499632268930118,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Johanna Rytting-Kaneryd",
+    "x": 103.8,
+    "y": 47.1,
+    "xg": 0.07470284968974125,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Sjoeke N\u00fcsken",
+    "x": 109.7,
+    "y": 44.9,
+    "xg": 0.4279196655426889,
+    "goal": 1
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 88.6,
+    "y": 49.1,
+    "xg": 0.025424377160165115,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Melanie Leupolz",
+    "x": 91.0,
+    "y": 37.5,
+    "xg": 0.04608795672357909,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Guro Reiten",
+    "x": 99.1,
+    "y": 37.7,
+    "xg": 0.15367392580098424,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 100.9,
+    "y": 55.3,
+    "xg": 0.09576922584525263,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Katie McCabe",
+    "x": 91.7,
+    "y": 28.9,
+    "xg": 0.06775529898566961,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Carlotte Wubben-Moy",
+    "x": 113.4,
+    "y": 45.4,
+    "xg": 0.016447263050750192,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Johanna Rytting-Kaneryd",
+    "x": 109.7,
+    "y": 45.3,
+    "xg": 0.2602144886124464,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 111.1,
+    "y": 33.5,
+    "xg": 0.3792980935840453,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 103.4,
+    "y": 36.0,
+    "xg": 0.2081437111303432,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Johanna Rytting-Kaneryd",
+    "x": 107.8,
+    "y": 42.8,
+    "xg": 0.46290276141936293,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 110.8,
+    "y": 55.0,
+    "xg": 0.018866912021293484,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Lauren James",
+    "x": 107.1,
+    "y": 20.5,
+    "xg": 0.07989309158238916,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Johanna Rytting-Kaneryd",
+    "x": 115.7,
+    "y": 33.6,
+    "xg": 0.013716058976066078,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 115.0,
+    "y": 47.5,
+    "xg": 0.02698862966796581,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Kim Little",
+    "x": 100.9,
+    "y": 42.0,
+    "xg": 0.0721522811869882,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 101.2,
+    "y": 35.5,
+    "xg": 0.15334935854174053,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 93.0,
+    "y": 37.4,
+    "xg": 0.039927539677678134,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Melanie Leupolz",
+    "x": 101.4,
+    "y": 34.1,
+    "xg": 0.09121601561228351,
+    "goal": 0
+  },
+  {
+    "team": "Chelsea FCW",
+    "player": "Ashley Elizabeth Marie Lawrence",
+    "x": 111.6,
+    "y": 26.2,
+    "xg": 0.09143705355565819,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Leila Ouahabi El Ouahabi",
+    "x": 108.9,
+    "y": 33.7,
+    "xg": 0.5291580178764603,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Leila Ouahabi El Ouahabi",
+    "x": 118.0,
+    "y": 35.7,
+    "xg": 0.10731832190374335,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Laia Aleixandri L\u00f3pez",
+    "x": 110.4,
+    "y": 45.0,
+    "xg": 0.01722589786248397,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Laia Aleixandri L\u00f3pez",
+    "x": 112.9,
+    "y": 50.8,
+    "xg": 0.09624279395265259,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Alex Greenwood",
+    "x": 111.7,
+    "y": 36.1,
+    "xg": 0.02735443776077497,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 110.3,
+    "y": 39.3,
+    "xg": 0.026047242310107823,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Frida Maanum",
+    "x": 109.2,
+    "y": 53.9,
+    "xg": 0.08271169672786247,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Lauren Hemp",
+    "x": 109.5,
+    "y": 31.7,
+    "xg": 0.20988179637765378,
+    "goal": 1
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Alex Greenwood",
+    "x": 115.9,
+    "y": 34.0,
+    "xg": 0.030746130793473502,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 94.9,
+    "y": 49.4,
+    "xg": 0.03014491453542121,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 107.0,
+    "y": 35.1,
+    "xg": 0.48913663096135035,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 111.0,
+    "y": 36.8,
+    "xg": 0.03433355848526318,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 80.0,
+    "y": 40.9,
+    "xg": 0.01404083041202533,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Laia Codina Panedas",
+    "x": 111.8,
+    "y": 34.5,
+    "xg": 0.38766677199009264,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Clo\u00e9 Zo\u00e9 Eyja Lacasse",
+    "x": 117.2,
+    "y": 45.1,
+    "xg": 0.05235701580812978,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Jessica Park",
+    "x": 108.2,
+    "y": 50.0,
+    "xg": 0.18762684866030355,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Mary Boio Fowler",
+    "x": 109.9,
+    "y": 47.1,
+    "xg": 0.09820960815561683,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Jessica Park",
+    "x": 106.2,
+    "y": 46.1,
+    "xg": 0.1403125855060121,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 98.2,
+    "y": 49.5,
+    "xg": 0.05115187499343824,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Ingrid Filippa Angeldal",
+    "x": 97.5,
+    "y": 42.2,
+    "xg": 0.04788383688085289,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 105.8,
+    "y": 56.9,
+    "xg": 0.026939653031255447,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Caitlin Jade Foord",
+    "x": 111.6,
+    "y": 32.5,
+    "xg": 0.2538629434382075,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Bethany Mead",
+    "x": 107.5,
+    "y": 43.6,
+    "xg": 0.011429019360704295,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 105.1,
+    "y": 39.2,
+    "xg": 0.008095441229200423,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 114.1,
+    "y": 40.1,
+    "xg": 0.40562405398572704,
+    "goal": 1
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Stephanie-Elise Catley",
+    "x": 109.9,
+    "y": 32.9,
+    "xg": 0.01118942788786533,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Emma Stina Blackstenius",
+    "x": 110.8,
+    "y": 43.9,
+    "xg": 0.07277810757813336,
+    "goal": 1
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Chloe Kelly",
+    "x": 103.2,
+    "y": 49.5,
+    "xg": 0.0930578328356735,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Ingrid Filippa Angeldal",
+    "x": 110.9,
+    "y": 45.0,
+    "xg": 0.5620026279638891,
+    "goal": 0
+  },
+  {
+    "team": "Arsenal WFC",
+    "player": "Alessia Russo",
+    "x": 103.6,
+    "y": 33.5,
+    "xg": 0.24159027763809854,
+    "goal": 0
+  },
+  {
+    "team": "Manchester City WFC",
+    "player": "Jessica Park",
+    "x": 101.8,
+    "y": 37.9,
+    "xg": 0.020544579593485095,
+    "goal": 0
+  }
+]

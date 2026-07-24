@@ -1,0 +1,101 @@
+[
+  {
+    "third": "defensive",
+    "channel": "central",
+    "x_bin": 0,
+    "y_bin": 2.67,
+    "pressures": 276,
+    "actual_regain_rate": 0.22826086956521738,
+    "predicted_regain_rate": 0.24182223803188566,
+    "reliable_regain_rate": 0.1826742118221484,
+    "shot_rate": 0.0036231884057971015
+  },
+  {
+    "third": "defensive",
+    "channel": "left",
+    "x_bin": 0,
+    "y_bin": 0,
+    "pressures": 464,
+    "actual_regain_rate": 0.20689655172413793,
+    "predicted_regain_rate": 0.20413968624643983,
+    "reliable_regain_rate": 0.17251756055964862,
+    "shot_rate": 0.0021551724137931034
+  },
+  {
+    "third": "attacking",
+    "channel": "central",
+    "x_bin": 8,
+    "y_bin": 2.67,
+    "pressures": 236,
+    "actual_regain_rate": 0.22033898305084745,
+    "predicted_regain_rate": 0.2049451983981529,
+    "reliable_regain_rate": 0.17217180601231905,
+    "shot_rate": 0.03389830508474576
+  },
+  {
+    "third": "middle",
+    "channel": "left",
+    "x_bin": 4,
+    "y_bin": 0,
+    "pressures": 582,
+    "actual_regain_rate": 0.20103092783505155,
+    "predicted_regain_rate": 0.2077617400027865,
+    "reliable_regain_rate": 0.17047866528846436,
+    "shot_rate": 0.010309278350515464
+  },
+  {
+    "third": "defensive",
+    "channel": "right",
+    "x_bin": 0,
+    "y_bin": 5.33,
+    "pressures": 465,
+    "actual_regain_rate": 0.1956989247311828,
+    "predicted_regain_rate": 0.2051530984095149,
+    "reliable_regain_rate": 0.16219328258684432,
+    "shot_rate": 0.0
+  },
+  {
+    "third": "attacking",
+    "channel": "right",
+    "x_bin": 8,
+    "y_bin": 5.33,
+    "pressures": 262,
+    "actual_regain_rate": 0.1984732824427481,
+    "predicted_regain_rate": 0.19190272715711518,
+    "reliable_regain_rate": 0.15468672581410825,
+    "shot_rate": 0.026717557251908396
+  },
+  {
+    "third": "middle",
+    "channel": "right",
+    "x_bin": 4,
+    "y_bin": 5.33,
+    "pressures": 646,
+    "actual_regain_rate": 0.1780185758513932,
+    "predicted_regain_rate": 0.17940648800728196,
+    "reliable_regain_rate": 0.15044905264897057,
+    "shot_rate": 0.0015479876160990713
+  },
+  {
+    "third": "attacking",
+    "channel": "left",
+    "x_bin": 8,
+    "y_bin": 0,
+    "pressures": 229,
+    "actual_regain_rate": 0.1965065502183406,
+    "predicted_regain_rate": 0.2077178457595714,
+    "reliable_regain_rate": 0.15022939618284178,
+    "shot_rate": 0.013100436681222707
+  },
+  {
+    "third": "middle",
+    "channel": "central",
+    "x_bin": 4,
+    "y_bin": 2.67,
+    "pressures": 460,
+    "actual_regain_rate": 0.1782608695652174,
+    "predicted_regain_rate": 0.18171135756803888,
+    "reliable_regain_rate": 0.14599275534648584,
+    "shot_rate": 0.008695652173913044
+  }
+]
